@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36212.18
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gadgethub", "Gadgethub.csproj", "{28F29246-C863-4817-B4F2-820FE87C374D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gadgethub_Client", "..\TechfixApp_Client\Gadgethub_Client.csproj", "{7B2CB69F-D5C5-447D-9188-BA6840A0EB14}"
+	ProjectSection(ProjectDependencies) = postProject
+		{28F29246-C863-4817-B4F2-820FE87C374D} = {28F29246-C863-4817-B4F2-820FE87C374D}
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{28F29246-C863-4817-B4F2-820FE87C374D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{28F29246-C863-4817-B4F2-820FE87C374D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{28F29246-C863-4817-B4F2-820FE87C374D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{28F29246-C863-4817-B4F2-820FE87C374D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B2CB69F-D5C5-447D-9188-BA6840A0EB14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B2CB69F-D5C5-447D-9188-BA6840A0EB14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B2CB69F-D5C5-447D-9188-BA6840A0EB14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B2CB69F-D5C5-447D-9188-BA6840A0EB14}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CD7DED4D-DACA-4726-9B69-282DDF7D53B5}
+	EndGlobalSection
+EndGlobal
